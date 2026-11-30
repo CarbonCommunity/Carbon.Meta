@@ -1,17 +1,17 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>618 jwt:expired</title>
-  </head>
-  <body>
-    <h1>Error 618 jwt:expired</h1>
-    <p>jwt:expired</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-iad-kiad7000148-IAD 1796082564 3288253582</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+{
+	"Version": "2.1.1315",
+	"InformationalVersion": "2.1.1315-Debug-main-110be34",
+	"Protocol": "2026.11.23.2",
+	"Platform": "Windows",
+	"Config": "Debug",
+	"Commit": {
+		"Branch": "main",
+		"HashLong": "110be34dafaf74c86be0ae6efda114208252de3f",
+		"HashShort": "110be34",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/110be34dafaf74c86be0ae6efda114208252de3f",
+		"Author": "raul",
+		"Comment": "Merged from core_autohooks",
+		"Tag": "edge_build",
+		"Date": "2026-11-23 18:40:13 +0100"
+	}
+}
