@@ -1,17 +1,17 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>618 jwt:expired</title>
-  </head>
-  <body>
-    <h1>Error 618 jwt:expired</h1>
-    <p>jwt:expired</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-iad-kiad7000208-IAD 1796126889 2514203534</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+{
+	"Version": "2.0.267",
+	"InformationalVersion": "2.0.267-MinimalUnix-production-d918fc8",
+	"Protocol": "2026.11.23.2",
+	"Platform": "Linux",
+	"Config": "MinimalUnix",
+	"Commit": {
+		"Branch": "production",
+		"HashLong": "d918fc863d93d4caf92c8a2f94e942fcd1076a04",
+		"HashShort": "d918fc8",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/d918fc863d93d4caf92c8a2f94e942fcd1076a04",
+		"Author": "raul",
+		"Comment": "Merged from main",
+		"Tag": "production_build",
+		"Date": "2026-11-23 16:06:29 +0100"
+	}
+}
