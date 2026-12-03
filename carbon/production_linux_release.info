@@ -1,17 +1,17 @@
 {
-	"Version": "2.0.267",
-	"InformationalVersion": "2.0.267-ReleaseUnix-production-d918fc8",
-	"Protocol": "2026.11.23.2",
+	"Version": "2.0.268",
+	"InformationalVersion": "2.0.268-ReleaseUnix-production-9934c71",
+	"Protocol": "2026.12.03.0",
 	"Platform": "Linux",
 	"Config": "ReleaseUnix",
 	"Commit": {
 		"Branch": "production",
-		"HashLong": "d918fc863d93d4caf92c8a2f94e942fcd1076a04",
-		"HashShort": "d918fc8",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/d918fc863d93d4caf92c8a2f94e942fcd1076a04",
+		"HashLong": "9934c716e89eb64b2681ae3202df2e719c204cfc",
+		"HashShort": "9934c71",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/9934c716e89eb64b2681ae3202df2e719c204cfc",
 		"Author": "raul",
 		"Comment": "Merged from main",
 		"Tag": "production_build",
-		"Date": "2026-11-23 16:06:29 +0100"
+		"Date": "2026-12-03 17:33:12 +0100"
 	}
 }
