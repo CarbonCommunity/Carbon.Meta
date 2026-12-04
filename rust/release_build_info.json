@@ -1,11 +1,11 @@
 {
   "Scm": {
     "Type": "Git",
-    "ChangeId": "131622-a3f71e",
+    "ChangeId": "131626-6ae274",
     "Branch": "release",
     "Repo": "Facepunch/Rust",
-    "Date": "03/12/2026 23:40:22",
-    "LongDate": 1796341222000
+    "Date": "04/12/2026 00:20:57",
+    "LongDate": 1796343657000
   },
   "Build": {
     "Id": null,
@@ -15,7 +15,7 @@
     "Name": null,
     "Node": "SVR-RUST-BS-01"
   },
-  "Date": 1796341222,
+  "Date": 1796343657,
   "DateString": "21 01 1970",
   "TimeString": "18:59"
 }
