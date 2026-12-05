@@ -1,6 +1,6 @@
 {
-	"Version": "2.3.1552",
-	"InformationalVersion": "2.3.1552-DebugUnix-rust_beta/staging-463be2b",
+	"Version": "2.3.1554",
+	"InformationalVersion": "2.3.1554-DebugUnix-rust_beta/staging-463be2b",
 	"Protocol": "2026.12.03.0",
 	"Platform": "Linux",
 	"Config": "DebugUnix",
