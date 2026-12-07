@@ -1,6 +1,6 @@
 {
-	"Version": "2.3.1555",
-	"InformationalVersion": "2.3.1555-MinimalUnix-rust_beta/staging-463be2b",
+	"Version": "2.3.1556",
+	"InformationalVersion": "2.3.1556-MinimalUnix-rust_beta/staging-463be2b",
 	"Protocol": "2026.12.03.0",
 	"Platform": "Linux",
 	"Config": "MinimalUnix",
