@@ -1,6 +1,6 @@
 {
-	"Version": "2.3.1559",
-	"InformationalVersion": "2.3.1559-Debug-rust_beta/staging-08c84e1",
+	"Version": "2.3.1560",
+	"InformationalVersion": "2.3.1560-Debug-rust_beta/staging-08c84e1",
 	"Protocol": "2026.12.03.1",
 	"Platform": "Windows",
 	"Config": "Debug",
