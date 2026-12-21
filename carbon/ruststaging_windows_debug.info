@@ -1,17 +1,17 @@
 {
-	"Version": "2.3.1561",
-	"InformationalVersion": "2.3.1561-Debug-rust_beta/staging-08c84e1",
-	"Protocol": "2026.12.03.1",
+	"Version": "3.3.1588",
+	"InformationalVersion": "3.3.1588-Debug-rust_beta/staging-cf8224a",
+	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Debug",
 	"Commit": {
 		"Branch": "rust_beta/staging",
-		"HashLong": "08c84e1141cf3ed4247f12b55d93ad2b6c149296",
-		"HashShort": "08c84e1",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/08c84e1141cf3ed4247f12b55d93ad2b6c149296",
+		"HashLong": "cf8224a24470e61b814f7e046b0f86671de706c9",
+		"HashShort": "cf8224a",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/cf8224a24470e61b814f7e046b0f86671de706c9",
 		"Author": "raul",
-		"Comment": "Support Rust staging's removal of EncryptedValue (userID, entityList, colliderValue)",
+		"Comment": "Merged from main",
 		"Tag": "rustbeta_staging_build",
-		"Date": "2026-12-09 03:51:54 +0100"
+		"Date": "2026-12-20 16:49:27 +0100"
 	}
 }
