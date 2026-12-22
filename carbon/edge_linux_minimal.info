@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1348",
-	"InformationalVersion": "3.1.1348-MinimalUnix-main-a46ed99",
+	"Version": "3.1.1349",
+	"InformationalVersion": "3.1.1349-MinimalUnix-main-be21bc6",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "MinimalUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "a46ed99a28d48f635c84be791707e0b3570651c7",
-		"HashShort": "a46ed99",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/a46ed99a28d48f635c84be791707e0b3570651c7",
+		"HashLong": "be21bc636bda6c0798fd1265824873aad5a01296",
+		"HashShort": "be21bc6",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/be21bc636bda6c0798fd1265824873aad5a01296",
 		"Author": "evs-ptr",
-		"Comment": "Merge branch 'fix/oven-speed'",
+		"Comment": "Merge branch 'fix/panel-logging'",
 		"Tag": "edge_build",
-		"Date": "2026-12-22 22:32:52 +0100"
+		"Date": "2026-12-22 22:55:13 +0100"
 	}
 }
