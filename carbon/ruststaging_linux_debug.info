@@ -1,6 +1,6 @@
 {
-	"Version": "3.3.1588",
-	"InformationalVersion": "3.3.1588-DebugUnix-rust_beta/staging-cf8224a",
+	"Version": "3.3.1589",
+	"InformationalVersion": "3.3.1589-DebugUnix-rust_beta/staging-cf8224a",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "DebugUnix",
