@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1343",
-	"InformationalVersion": "3.1.1343-Debug-main-cb758f3",
+	"Version": "3.1.1344",
+	"InformationalVersion": "3.1.1344-Debug-main-7ec2df2",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Debug",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "cb758f3baec6829d465b194d5c631f48bb979767",
-		"HashShort": "cb758f3",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/cb758f3baec6829d465b194d5c631f48bb979767",
+		"HashLong": "7ec2df296213aebf4dcc0234cbb97aa09482faa4",
+		"HashShort": "7ec2df2",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/7ec2df296213aebf4dcc0234cbb97aa09482faa4",
 		"Author": "raul",
-		"Comment": "Merge branch 'feature/panel-content'",
+		"Comment": "Web panel: teams, clans, and a chat history with every message  Teams, Clans, ClanDetails and ClanLogo send what the game shows the members, for accounts with players_view. The chat of a clan also needs chat_view.  The history sent to the panel was the game's, which leaves out messages a chat plugin sends itself: they showed up live and were gone after a reload. It's now the panel's own and has everything. Messages by the server and from other panels also arrive live.",
 		"Tag": "edge_build",
-		"Date": "2026-12-22 19:08:23 +0100"
+		"Date": "2026-12-22 20:06:37 +0100"
 	}
 }
