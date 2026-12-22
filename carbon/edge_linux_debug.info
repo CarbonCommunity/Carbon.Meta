@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1339",
-	"InformationalVersion": "3.1.1339-DebugUnix-main-1656403",
+	"Version": "3.1.1340",
+	"InformationalVersion": "3.1.1340-DebugUnix-main-18553a9",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "DebugUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "16564031dab8641de7a5c38a717edf80e8f65a10",
-		"HashShort": "1656403",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/16564031dab8641de7a5c38a717edf80e8f65a10",
+		"HashLong": "18553a94e22c446d8399d94f7735312e248f84b0",
+		"HashShort": "18553a9",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/18553a94e22c446d8399d94f7735312e248f84b0",
 		"Author": "evs-ptr",
-		"Comment": "Merge branch 'fix/oxide-canary-compat'",
+		"Comment": "Merge branch 'fix/panel-players'",
 		"Tag": "edge_build",
-		"Date": "2026-12-22 16:18:49 +0100"
+		"Date": "2026-12-22 16:26:04 +0100"
 	}
 }

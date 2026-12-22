@@ -1,1 +1,17 @@
-Not Found
+{
+	"Version": "3.1.1340",
+	"InformationalVersion": "3.1.1340-Minimal-main-18553a9",
+	"Protocol": "2027.01.07.0",
+	"Platform": "Windows",
+	"Config": "Minimal",
+	"Commit": {
+		"Branch": "main",
+		"HashLong": "18553a94e22c446d8399d94f7735312e248f84b0",
+		"HashShort": "18553a9",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/18553a94e22c446d8399d94f7735312e248f84b0",
+		"Author": "evs-ptr",
+		"Comment": "Merge branch 'fix/panel-players'",
+		"Tag": "edge_build",
+		"Date": "2026-12-22 16:26:04 +0100"
+	}
+}
