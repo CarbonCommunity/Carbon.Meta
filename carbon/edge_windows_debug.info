@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1337",
-	"InformationalVersion": "3.1.1337-Debug-main-869b1d5",
+	"Version": "3.1.1338",
+	"InformationalVersion": "3.1.1338-Debug-main-04cc7f1",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Debug",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "869b1d55278218b4808a51c491d02415f5241c9e",
-		"HashShort": "869b1d5",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/869b1d55278218b4808a51c491d02415f5241c9e",
+		"HashLong": "04cc7f1edf548e77d04a99e26b7d9d84a4a9a57d",
+		"HashShort": "04cc7f1",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/04cc7f1edf548e77d04a99e26b7d9d84a4a9a57d",
 		"Author": "evs-ptr",
-		"Comment": "Merge branch 'production'",
+		"Comment": "Merge pull request #158 from CarbonCommunity/fix/self-update-rust-target  fix: carbon updates getting stuck or installing before rust is updated",
 		"Tag": "edge_build",
-		"Date": "2026-12-22 13:23:03 +0100"
+		"Date": "2026-12-22 13:38:48 +0100"
 	}
 }
