@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1345",
-	"InformationalVersion": "3.1.1345-Debug-main-5915e06",
+	"Version": "3.1.1346",
+	"InformationalVersion": "3.1.1346-Debug-main-19cc101",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Debug",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "5915e069592c57c2698db7fbfed59494a159bdcc",
-		"HashShort": "5915e06",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/5915e069592c57c2698db7fbfed59494a159bdcc",
-		"Author": "raul",
-		"Comment": "Web panel: every entity in the world, by kind and with its place  EntityKinds counts the entities of each prefab, EntityPlaces gives the world positions and owners of some or all of them, 10,000 at most. Both can be limited to an owner or an area.",
+		"HashLong": "19cc1011754c214eca4708f605a066365aa6a786",
+		"HashShort": "19cc101",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/19cc1011754c214eca4708f605a066365aa6a786",
+		"Author": "evs-ptr",
+		"Comment": "Merge branch 'fix/plugin-discovery'",
 		"Tag": "edge_build",
-		"Date": "2026-12-22 21:06:10 +0100"
+		"Date": "2026-12-22 21:53:13 +0100"
 	}
 }
