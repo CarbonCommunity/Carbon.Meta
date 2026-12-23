@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1349",
-	"InformationalVersion": "3.1.1349-Minimal-main-be21bc6",
+	"Version": "3.1.1350",
+	"InformationalVersion": "3.1.1350-Minimal-main-0f08ae7",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Minimal",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "be21bc636bda6c0798fd1265824873aad5a01296",
-		"HashShort": "be21bc6",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/be21bc636bda6c0798fd1265824873aad5a01296",
-		"Author": "evs-ptr",
-		"Comment": "Merge branch 'fix/panel-logging'",
+		"HashLong": "0f08ae7328c96b2c0a1ff0e7a0d30419f4f824ac",
+		"HashShort": "0f08ae7",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/0f08ae7328c96b2c0a1ff0e7a0d30419f4f824ac",
+		"Author": "raul",
+		"Comment": "Merge branch 'feature/panel-encryption'",
 		"Tag": "edge_build",
-		"Date": "2026-12-22 22:55:13 +0100"
+		"Date": "2026-12-23 01:17:24 +0100"
 	}
 }
