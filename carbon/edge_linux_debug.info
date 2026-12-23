@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1352",
-	"InformationalVersion": "3.1.1352-DebugUnix-main-811f9cf",
+	"Version": "3.1.1353",
+	"InformationalVersion": "3.1.1353-DebugUnix-main-3d9a91d",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "DebugUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "811f9cfa2762ecaaa4b09f50ed7a4101108f8e18",
-		"HashShort": "811f9cf",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/811f9cfa2762ecaaa4b09f50ed7a4101108f8e18",
+		"HashLong": "3d9a91dcc613e33c86c50740b31fa1f3a32d6f7c",
+		"HashShort": "3d9a91d",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/3d9a91dcc613e33c86c50740b31fa1f3a32d6f7c",
 		"Author": "raul",
-		"Comment": "Ship an empty environment.sh in Linux Ferrite builds",
+		"Comment": "Merge branch 'feature/panel-file-actions'",
 		"Tag": "edge_build",
-		"Date": "2026-12-23 03:36:33 +0100"
+		"Date": "2026-12-23 04:47:46 +0100"
 	}
 }
