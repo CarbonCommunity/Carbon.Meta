@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1351",
-	"InformationalVersion": "3.1.1351-Debug-main-075ce6f",
+	"Version": "3.1.1352",
+	"InformationalVersion": "3.1.1352-Debug-main-811f9cf",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Debug",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "075ce6fbc9970bada6966879f6af282e4a9ff9e7",
-		"HashShort": "075ce6f",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/075ce6fbc9970bada6966879f6af282e4a9ff9e7",
+		"HashLong": "811f9cfa2762ecaaa4b09f50ed7a4101108f8e18",
+		"HashShort": "811f9cf",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/811f9cfa2762ecaaa4b09f50ed7a4101108f8e18",
 		"Author": "raul",
-		"Comment": "Merge branch 'feature/ferrite-unity-cleanup'",
+		"Comment": "Ship an empty environment.sh in Linux Ferrite builds",
 		"Tag": "edge_build",
-		"Date": "2026-12-23 02:19:10 +0100"
+		"Date": "2026-12-23 03:36:33 +0100"
 	}
 }

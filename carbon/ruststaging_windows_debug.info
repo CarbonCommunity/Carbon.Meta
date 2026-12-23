@@ -1,17 +1,17 @@
 {
-	"Version": "3.3.1593",
-	"InformationalVersion": "3.3.1593-Debug-rust_beta/staging-24802fe",
+	"Version": "3.3.1594",
+	"InformationalVersion": "3.3.1594-Debug-rust_beta/staging-338262a",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Debug",
 	"Commit": {
 		"Branch": "rust_beta/staging",
-		"HashLong": "24802fe2d26af40525dff18dbff00d4bb27b9c3f",
-		"HashShort": "24802fe",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/24802fe2d26af40525dff18dbff00d4bb27b9c3f",
+		"HashLong": "338262a1f199b47425547902b8d1412d38227d12",
+		"HashShort": "338262a",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/338262a1f199b47425547902b8d1412d38227d12",
 		"Author": "raul",
 		"Comment": "Merged from main",
 		"Tag": "rustbeta_staging_build",
-		"Date": "2026-12-22 22:08:32 +0100"
+		"Date": "2026-12-23 03:36:58 +0100"
 	}
 }
