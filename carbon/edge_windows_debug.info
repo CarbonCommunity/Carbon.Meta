@@ -1,17 +1,1 @@
-{
-	"Version": "3.1.1358",
-	"InformationalVersion": "3.1.1358-Debug-main-6e5ac7d",
-	"Protocol": "2027.01.07.0",
-	"Platform": "Windows",
-	"Config": "Debug",
-	"Commit": {
-		"Branch": "main",
-		"HashLong": "6e5ac7daf32eba2f69db4c853b706ba2c5f39a65",
-		"HashShort": "6e5ac7d",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/6e5ac7daf32eba2f69db4c853b706ba2c5f39a65",
-		"Author": "raul",
-		"Comment": "`WebControlPanel` pool the encrypted send path and cut allocations in panel calls",
-		"Tag": "edge_build",
-		"Date": "2026-12-23 14:01:01 +0100"
-	}
-}
+Not Found
