@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1360",
-	"InformationalVersion": "3.1.1360-MinimalUnix-main-b2c4a90",
+	"Version": "3.1.1361",
+	"InformationalVersion": "3.1.1361-MinimalUnix-main-9c468eb",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "MinimalUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "b2c4a9017b05864881715fcbdc7a442ca5cc9499",
-		"HashShort": "b2c4a90",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/b2c4a9017b05864881715fcbdc7a442ca5cc9499",
-		"Author": "raul",
-		"Comment": "Merge branch 'feature/panel-file-rights'",
+		"HashLong": "9c468eb64fadee1bc805ac24fcc249f7527df8e1",
+		"HashShort": "9c468eb",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/9c468eb64fadee1bc805ac24fcc249f7527df8e1",
+		"Author": "evs-ptr",
+		"Comment": "Merge pull request #160 from CarbonCommunity/fix/extension-signatures  fix: oxide extensions failing to load",
 		"Tag": "edge_build",
-		"Date": "2026-12-23 14:27:36 +0100"
+		"Date": "2026-12-23 14:38:41 +0100"
 	}
 }
