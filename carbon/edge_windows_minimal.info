@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1361",
-	"InformationalVersion": "3.1.1361-Minimal-main-9c468eb",
+	"Version": "3.1.1362",
+	"InformationalVersion": "3.1.1362-Minimal-main-286f484",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Minimal",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "9c468eb64fadee1bc805ac24fcc249f7527df8e1",
-		"HashShort": "9c468eb",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/9c468eb64fadee1bc805ac24fcc249f7527df8e1",
-		"Author": "evs-ptr",
-		"Comment": "Merge pull request #160 from CarbonCommunity/fix/extension-signatures  fix: oxide extensions failing to load",
+		"HashLong": "286f4847ddf68b5e3581e30249a90abaad532a5f",
+		"HashShort": "286f484",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/286f4847ddf68b5e3581e30249a90abaad532a5f",
+		"Author": "raul",
+		"Comment": "Merge branch 'feature/map-respawns'",
 		"Tag": "edge_build",
-		"Date": "2026-12-23 14:38:41 +0100"
+		"Date": "2026-12-23 21:38:43 +0100"
 	}
 }
