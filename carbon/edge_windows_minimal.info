@@ -1,1 +1,17 @@
-Not Found
+{
+	"Version": "3.1.1357",
+	"InformationalVersion": "3.1.1357-Minimal-main-35e32b8",
+	"Protocol": "2027.01.07.0",
+	"Platform": "Windows",
+	"Config": "Minimal",
+	"Commit": {
+		"Branch": "main",
+		"HashLong": "35e32b8fd4c182081787ce127d44458e08776ca7",
+		"HashShort": "35e32b8",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/35e32b8fd4c182081787ce127d44458e08776ca7",
+		"Author": "raul",
+		"Comment": "Merge branch 'feature/panel-code-help'",
+		"Tag": "edge_build",
+		"Date": "2026-12-23 13:52:02 +0100"
+	}
+}
