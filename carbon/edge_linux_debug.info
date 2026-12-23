@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1356",
-	"InformationalVersion": "3.1.1356-DebugUnix-main-d54cc0a",
+	"Version": "3.1.1357",
+	"InformationalVersion": "3.1.1357-DebugUnix-main-35e32b8",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "DebugUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "d54cc0a824934d7409cc3d6b8f7edeaf3f36d4c6",
-		"HashShort": "d54cc0a",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/d54cc0a824934d7409cc3d6b8f7edeaf3f36d4c6",
-		"Author": "evs-ptr",
-		"Comment": "Merge branch 'fix/panel-and-loading'",
+		"HashLong": "35e32b8fd4c182081787ce127d44458e08776ca7",
+		"HashShort": "35e32b8",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/35e32b8fd4c182081787ce127d44458e08776ca7",
+		"Author": "raul",
+		"Comment": "Merge branch 'feature/panel-code-help'",
 		"Tag": "edge_build",
-		"Date": "2026-12-23 12:35:31 +0100"
+		"Date": "2026-12-23 13:52:02 +0100"
 	}
 }
