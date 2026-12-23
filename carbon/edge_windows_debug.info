@@ -1,1 +1,17 @@
-Not Found
+{
+	"Version": "3.1.1360",
+	"InformationalVersion": "3.1.1360-Debug-main-b2c4a90",
+	"Protocol": "2027.01.07.0",
+	"Platform": "Windows",
+	"Config": "Debug",
+	"Commit": {
+		"Branch": "main",
+		"HashLong": "b2c4a9017b05864881715fcbdc7a442ca5cc9499",
+		"HashShort": "b2c4a90",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/b2c4a9017b05864881715fcbdc7a442ca5cc9499",
+		"Author": "raul",
+		"Comment": "Merge branch 'feature/panel-file-rights'",
+		"Tag": "edge_build",
+		"Date": "2026-12-23 14:27:36 +0100"
+	}
+}
