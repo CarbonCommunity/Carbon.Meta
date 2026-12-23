@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1355",
-	"InformationalVersion": "3.1.1355-MinimalUnix-main-e71d924",
+	"Version": "3.1.1356",
+	"InformationalVersion": "3.1.1356-MinimalUnix-main-d54cc0a",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "MinimalUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "e71d924ca5830b3b54b1039533b16e3973ef88ba",
-		"HashShort": "e71d924",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/e71d924ca5830b3b54b1039533b16e3973ef88ba",
+		"HashLong": "d54cc0a824934d7409cc3d6b8f7edeaf3f36d4c6",
+		"HashShort": "d54cc0a",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/d54cc0a824934d7409cc3d6b8f7edeaf3f36d4c6",
 		"Author": "evs-ptr",
-		"Comment": "Merge branch 'fix/vanish-ghosts'",
+		"Comment": "Merge branch 'fix/panel-and-loading'",
 		"Tag": "edge_build",
-		"Date": "2026-12-23 11:35:40 +0100"
+		"Date": "2026-12-23 12:35:31 +0100"
 	}
 }

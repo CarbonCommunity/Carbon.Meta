@@ -1,17 +1,1 @@
-{
-	"Version": "3.1.1355",
-	"InformationalVersion": "3.1.1355-Debug-main-e71d924",
-	"Protocol": "2027.01.07.0",
-	"Platform": "Windows",
-	"Config": "Debug",
-	"Commit": {
-		"Branch": "main",
-		"HashLong": "e71d924ca5830b3b54b1039533b16e3973ef88ba",
-		"HashShort": "e71d924",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/e71d924ca5830b3b54b1039533b16e3973ef88ba",
-		"Author": "evs-ptr",
-		"Comment": "Merge branch 'fix/vanish-ghosts'",
-		"Tag": "edge_build",
-		"Date": "2026-12-23 11:35:40 +0100"
-	}
-}
+Not Found
