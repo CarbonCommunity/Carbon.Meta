@@ -1,17 +1,1 @@
-{
-	"Version": "3.1.1356",
-	"InformationalVersion": "3.1.1356-Debug-main-d54cc0a",
-	"Protocol": "2027.01.07.0",
-	"Platform": "Windows",
-	"Config": "Debug",
-	"Commit": {
-		"Branch": "main",
-		"HashLong": "d54cc0a824934d7409cc3d6b8f7edeaf3f36d4c6",
-		"HashShort": "d54cc0a",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/d54cc0a824934d7409cc3d6b8f7edeaf3f36d4c6",
-		"Author": "evs-ptr",
-		"Comment": "Merge branch 'fix/panel-and-loading'",
-		"Tag": "edge_build",
-		"Date": "2026-12-23 12:35:31 +0100"
-	}
-}
+Not Found
