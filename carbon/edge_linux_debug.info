@@ -1,17 +1,3 @@
-{
-	"Version": "3.1.1350",
-	"InformationalVersion": "3.1.1350-DebugUnix-main-0f08ae7",
-	"Protocol": "2027.01.07.0",
-	"Platform": "Linux",
-	"Config": "DebugUnix",
-	"Commit": {
-		"Branch": "main",
-		"HashLong": "0f08ae7328c96b2c0a1ff0e7a0d30419f4f824ac",
-		"HashShort": "0f08ae7",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/0f08ae7328c96b2c0a1ff0e7a0d30419f4f824ac",
-		"Author": "raul",
-		"Comment": "Merge branch 'feature/panel-encryption'",
-		"Tag": "edge_build",
-		"Date": "2026-12-23 01:17:24 +0100"
-	}
-}
+<html><body><h1>504 Gateway Time-out</h1>
+The server didn't respond in time.
+</body></html>
