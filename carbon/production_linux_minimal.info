@@ -1,17 +1,17 @@
 {
-	"Version": "2.0.273",
-	"InformationalVersion": "2.0.273-MinimalUnix-production-bf625d1",
+	"Version": "2.0.274",
+	"InformationalVersion": "2.0.274-MinimalUnix-production-ef3eda0",
 	"Protocol": "2026.12.03.1",
 	"Platform": "Linux",
 	"Config": "MinimalUnix",
 	"Commit": {
 		"Branch": "production",
-		"HashLong": "bf625d1155fd098a60e9fc93ef9531f1bc0ff6a8",
-		"HashShort": "bf625d1",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/bf625d1155fd098a60e9fc93ef9531f1bc0ff6a8",
+		"HashLong": "ef3eda01136529435f0ed9bc66d8859e713af628",
+		"HashShort": "ef3eda0",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/ef3eda01136529435f0ed9bc66d8859e713af628",
 		"Author": "raul",
-		"Comment": "Merged from production-bridge",
+		"Comment": "`Carbon.Compat` fix Oxide extensions failing to call `Permission.PermissionExists`",
 		"Tag": "production_build",
-		"Date": "2026-12-19 01:49:40 +0100"
+		"Date": "2026-12-24 13:00:58 +0100"
 	}
 }

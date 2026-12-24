@@ -1,17 +1,1 @@
-{
-	"Version": "2.0.273",
-	"InformationalVersion": "2.0.273-Release-production-bf625d1",
-	"Protocol": "2026.12.03.1",
-	"Platform": "Windows",
-	"Config": "Release",
-	"Commit": {
-		"Branch": "production",
-		"HashLong": "bf625d1155fd098a60e9fc93ef9531f1bc0ff6a8",
-		"HashShort": "bf625d1",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/bf625d1155fd098a60e9fc93ef9531f1bc0ff6a8",
-		"Author": "raul",
-		"Comment": "Merged from production-bridge",
-		"Tag": "production_build",
-		"Date": "2026-12-19 01:49:40 +0100"
-	}
-}
+Not Found
