@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1364",
-	"InformationalVersion": "3.1.1364-Minimal-main-47a2b1d",
+	"Version": "3.1.1365",
+	"InformationalVersion": "3.1.1365-Minimal-main-448aad7",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Minimal",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "47a2b1dfca0aa154ae68df79137a95e2cada28f1",
-		"HashShort": "47a2b1d",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/47a2b1dfca0aa154ae68df79137a95e2cada28f1",
+		"HashLong": "448aad71e219d330345c829ec243cb39141eda5c",
+		"HashShort": "448aad7",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/448aad71e219d330345c829ec243cb39141eda5c",
 		"Author": "raul",
-		"Comment": "Merge branch 'feature/map-pictures'",
+		"Comment": "Merge branch 'fix/map-zones-start'",
 		"Tag": "edge_build",
-		"Date": "2026-12-24 16:44:44 +0100"
+		"Date": "2026-12-24 16:54:25 +0100"
 	}
 }
