@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1363",
-	"InformationalVersion": "3.1.1363-MinimalUnix-main-d2df041",
+	"Version": "3.1.1364",
+	"InformationalVersion": "3.1.1364-MinimalUnix-main-47a2b1d",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "MinimalUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "d2df041adb40d1caadce1be9ff90f73fde125038",
-		"HashShort": "d2df041",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/d2df041adb40d1caadce1be9ff90f73fde125038",
+		"HashLong": "47a2b1dfca0aa154ae68df79137a95e2cada28f1",
+		"HashShort": "47a2b1d",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/47a2b1dfca0aa154ae68df79137a95e2cada28f1",
 		"Author": "raul",
-		"Comment": "Merge branch 'feature/map-npcs'",
+		"Comment": "Merge branch 'feature/map-pictures'",
 		"Tag": "edge_build",
-		"Date": "2026-12-24 16:38:10 +0100"
+		"Date": "2026-12-24 16:44:44 +0100"
 	}
 }
