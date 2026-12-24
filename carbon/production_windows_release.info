@@ -1,1 +1,17 @@
-Not Found
+{
+	"Version": "2.0.274",
+	"InformationalVersion": "2.0.274-Release-production-ef3eda0",
+	"Protocol": "2026.12.03.1",
+	"Platform": "Windows",
+	"Config": "Release",
+	"Commit": {
+		"Branch": "production",
+		"HashLong": "ef3eda01136529435f0ed9bc66d8859e713af628",
+		"HashShort": "ef3eda0",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/ef3eda01136529435f0ed9bc66d8859e713af628",
+		"Author": "raul",
+		"Comment": "`Carbon.Compat` fix Oxide extensions failing to call `Permission.PermissionExists`",
+		"Tag": "production_build",
+		"Date": "2026-12-24 13:00:58 +0100"
+	}
+}
