@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1365",
-	"InformationalVersion": "3.1.1365-Debug-main-448aad7",
+	"Version": "3.1.1366",
+	"InformationalVersion": "3.1.1366-Debug-main-bedc063",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Debug",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "448aad71e219d330345c829ec243cb39141eda5c",
-		"HashShort": "448aad7",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/448aad71e219d330345c829ec243cb39141eda5c",
+		"HashLong": "bedc0634991d380fa655c5baf66bc0fe65dff828",
+		"HashShort": "bedc063",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/bedc0634991d380fa655c5baf66bc0fe65dff828",
 		"Author": "raul",
-		"Comment": "Merge branch 'fix/map-zones-start'",
+		"Comment": "`WorldExtras` network the scale of entities that were scaled on purpose in the map file",
 		"Tag": "edge_build",
-		"Date": "2026-12-24 16:54:25 +0100"
+		"Date": "2026-12-25 00:32:42 +0100"
 	}
 }
