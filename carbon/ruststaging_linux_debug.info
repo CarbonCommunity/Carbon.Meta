@@ -1,6 +1,6 @@
 {
-	"Version": "3.3.1599",
-	"InformationalVersion": "3.3.1599-DebugUnix-rust_beta/staging-c5f9678",
+	"Version": "3.3.1600",
+	"InformationalVersion": "3.3.1600-DebugUnix-rust_beta/staging-c5f9678",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "DebugUnix",
