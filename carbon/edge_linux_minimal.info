@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1372",
-	"InformationalVersion": "3.1.1372-MinimalUnix-main-b7d13c1",
+	"Version": "3.1.1373",
+	"InformationalVersion": "3.1.1373-MinimalUnix-main-dd5e787",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "MinimalUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "b7d13c14750c5cb8e0e9511ce467396e3dd847b6",
-		"HashShort": "b7d13c1",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/b7d13c14750c5cb8e0e9511ce467396e3dd847b6",
+		"HashLong": "dd5e787894d48b827ef06721a9c014fe1b873884",
+		"HashShort": "dd5e787",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/dd5e787894d48b827ef06721a9c014fe1b873884",
 		"Author": "raul",
-		"Comment": "`WebControlPanel` files follow the folders of Carbon, wherever switches like `-carbon.rootdir` and `-carbon.scriptdir` put them",
+		"Comment": "Rename `rust_beta/release` to `release`, and its builds to `release_build`",
 		"Tag": "edge_build",
-		"Date": "2026-12-25 17:17:42 +0100"
+		"Date": "2026-12-25 18:14:30 +0100"
 	}
 }
