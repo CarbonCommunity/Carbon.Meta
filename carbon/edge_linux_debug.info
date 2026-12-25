@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1373",
-	"InformationalVersion": "3.1.1373-DebugUnix-main-dd5e787",
+	"Version": "3.1.1374",
+	"InformationalVersion": "3.1.1374-DebugUnix-main-7c14a58",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "DebugUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "dd5e787894d48b827ef06721a9c014fe1b873884",
-		"HashShort": "dd5e787",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/dd5e787894d48b827ef06721a9c014fe1b873884",
+		"HashLong": "7c14a58c3f45e05a7dacb336f42bc8dc1c7edb3c",
+		"HashShort": "7c14a58",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/7c14a58c3f45e05a7dacb336f42bc8dc1c7edb3c",
 		"Author": "raul",
-		"Comment": "Rename `rust_beta/release` to `release`, and its builds to `release_build`",
+		"Comment": "`Carbon.Bridge` merge the startup logs into one line, with the ID of the server printed once",
 		"Tag": "edge_build",
-		"Date": "2026-12-25 18:14:30 +0100"
+		"Date": "2026-12-25 18:47:21 +0100"
 	}
 }
