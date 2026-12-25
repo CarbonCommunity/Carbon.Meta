@@ -1,6 +1,6 @@
 {
-	"Version": "3.3.1604",
-	"InformationalVersion": "3.3.1604-MinimalUnix-rust_beta/staging-b309d03",
+	"Version": "3.3.1605",
+	"InformationalVersion": "3.3.1605-MinimalUnix-rust_beta/staging-b309d03",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "MinimalUnix",
