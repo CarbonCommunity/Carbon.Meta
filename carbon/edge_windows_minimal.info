@@ -1,17 +1,1 @@
-{
-	"Version": "3.1.1372",
-	"InformationalVersion": "3.1.1372-Minimal-main-b7d13c1",
-	"Protocol": "2027.01.07.0",
-	"Platform": "Windows",
-	"Config": "Minimal",
-	"Commit": {
-		"Branch": "main",
-		"HashLong": "b7d13c14750c5cb8e0e9511ce467396e3dd847b6",
-		"HashShort": "b7d13c1",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/b7d13c14750c5cb8e0e9511ce467396e3dd847b6",
-		"Author": "raul",
-		"Comment": "`WebControlPanel` files follow the folders of Carbon, wherever switches like `-carbon.rootdir` and `-carbon.scriptdir` put them",
-		"Tag": "edge_build",
-		"Date": "2026-12-25 17:17:42 +0100"
-	}
-}
+Not Found

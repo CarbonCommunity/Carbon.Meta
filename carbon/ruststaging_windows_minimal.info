@@ -1,1 +1,17 @@
-Not Found
+{
+	"Version": "3.3.1602",
+	"InformationalVersion": "3.3.1602-Minimal-rust_beta/staging-77a1c33",
+	"Protocol": "2027.01.07.0",
+	"Platform": "Windows",
+	"Config": "Minimal",
+	"Commit": {
+		"Branch": "rust_beta/staging",
+		"HashLong": "77a1c33aa078cac91a10a756eb28648cfc755979",
+		"HashShort": "77a1c33",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/77a1c33aa078cac91a10a756eb28648cfc755979",
+		"Author": "raul",
+		"Comment": "Merged from main",
+		"Tag": "rustbeta_staging_build",
+		"Date": "2026-12-25 18:10:55 +0100"
+	}
+}
