@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1368",
-	"InformationalVersion": "3.1.1368-Minimal-main-32260d8",
+	"Version": "3.1.1369",
+	"InformationalVersion": "3.1.1369-Minimal-main-3a497b3",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Minimal",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "32260d804ea131915e394c535312bc21fe350558",
-		"HashShort": "32260d8",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/32260d804ea131915e394c535312bc21fe350558",
+		"HashLong": "3a497b3dea1bc3d8f580a288b34c69792ef6f9b1",
+		"HashShort": "3a497b3",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/3a497b3dea1bc3d8f580a288b34c69792ef6f9b1",
 		"Author": "raul",
-		"Comment": "Merge branch 'fix/map-card-readers'",
+		"Comment": "Merge branch 'feature/map-reports'",
 		"Tag": "edge_build",
-		"Date": "2026-12-25 05:07:48 +0100"
+		"Date": "2026-12-25 05:18:04 +0100"
 	}
 }
