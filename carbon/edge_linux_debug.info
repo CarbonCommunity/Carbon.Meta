@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1369",
-	"InformationalVersion": "3.1.1369-DebugUnix-main-3a497b3",
+	"Version": "3.1.1370",
+	"InformationalVersion": "3.1.1370-DebugUnix-main-18585dc",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "DebugUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "3a497b3dea1bc3d8f580a288b34c69792ef6f9b1",
-		"HashShort": "3a497b3",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/3a497b3dea1bc3d8f580a288b34c69792ef6f9b1",
+		"HashLong": "18585dc42499a91424452b416bce6ae834b5c9e6",
+		"HashShort": "18585dc",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/18585dc42499a91424452b416bce6ae834b5c9e6",
 		"Author": "raul",
-		"Comment": "Merge branch 'feature/map-reports'",
+		"Comment": "Merge branch 'feature/map-npc-presets'",
 		"Tag": "edge_build",
-		"Date": "2026-12-25 05:18:04 +0100"
+		"Date": "2026-12-25 05:25:29 +0100"
 	}
 }
