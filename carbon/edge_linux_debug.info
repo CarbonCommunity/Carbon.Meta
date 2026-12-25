@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1367",
-	"InformationalVersion": "3.1.1367-DebugUnix-main-7e90f42",
+	"Version": "3.1.1368",
+	"InformationalVersion": "3.1.1368-DebugUnix-main-32260d8",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "DebugUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "7e90f42c65418c8956855cd86531a47d62d20f5b",
-		"HashShort": "7e90f42",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/7e90f42c65418c8956855cd86531a47d62d20f5b",
+		"HashLong": "32260d804ea131915e394c535312bc21fe350558",
+		"HashShort": "32260d8",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/32260d804ea131915e394c535312bc21fe350558",
 		"Author": "raul",
-		"Comment": "Updated CuiImageComponent.PpuMultiplier to PixelsPerUnitMultiplier (backward compatibility)",
+		"Comment": "Merge branch 'fix/map-card-readers'",
 		"Tag": "edge_build",
-		"Date": "2026-12-25 01:54:34 +0100"
+		"Date": "2026-12-25 05:07:48 +0100"
 	}
 }
