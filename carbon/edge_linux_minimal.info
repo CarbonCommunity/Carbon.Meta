@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1370",
-	"InformationalVersion": "3.1.1370-MinimalUnix-main-18585dc",
+	"Version": "3.1.1371",
+	"InformationalVersion": "3.1.1371-MinimalUnix-main-990a90f",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "MinimalUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "18585dc42499a91424452b416bce6ae834b5c9e6",
-		"HashShort": "18585dc",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/18585dc42499a91424452b416bce6ae834b5c9e6",
+		"HashLong": "990a90f0650faf260822b8ec7e69727595cef520",
+		"HashShort": "990a90f",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/990a90f0650faf260822b8ec7e69727595cef520",
 		"Author": "raul",
-		"Comment": "Merge branch 'feature/map-npc-presets'",
+		"Comment": "`Carbon.Map` move `WorldExtras` and `MapZones` into a package of their own, and pool what they use",
 		"Tag": "edge_build",
-		"Date": "2026-12-25 05:25:29 +0100"
+		"Date": "2026-12-25 06:17:12 +0100"
 	}
 }
