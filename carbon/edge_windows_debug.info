@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1366",
-	"InformationalVersion": "3.1.1366-Debug-main-bedc063",
+	"Version": "3.1.1367",
+	"InformationalVersion": "3.1.1367-Debug-main-7e90f42",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Debug",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "bedc0634991d380fa655c5baf66bc0fe65dff828",
-		"HashShort": "bedc063",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/bedc0634991d380fa655c5baf66bc0fe65dff828",
+		"HashLong": "7e90f42c65418c8956855cd86531a47d62d20f5b",
+		"HashShort": "7e90f42",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/7e90f42c65418c8956855cd86531a47d62d20f5b",
 		"Author": "raul",
-		"Comment": "`WorldExtras` network the scale of entities that were scaled on purpose in the map file",
+		"Comment": "Updated CuiImageComponent.PpuMultiplier to PixelsPerUnitMultiplier (backward compatibility)",
 		"Tag": "edge_build",
-		"Date": "2026-12-25 00:32:42 +0100"
+		"Date": "2026-12-25 01:54:34 +0100"
 	}
 }
