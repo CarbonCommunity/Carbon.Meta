@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1375",
-	"InformationalVersion": "3.1.1375-Minimal-main-bcd4993",
+	"Version": "3.1.1376",
+	"InformationalVersion": "3.1.1376-Minimal-main-24de4da",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Minimal",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "bcd49933ff0f7991a0f9b866aa3988843b28ceee",
-		"HashShort": "bcd4993",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/bcd49933ff0f7991a0f9b866aa3988843b28ceee",
+		"HashLong": "24de4da24b3127137c4c6b24ef2cba4bf2d2269c",
+		"HashShort": "24de4da",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/24de4da24b3127137c4c6b24ef2cba4bf2d2269c",
 		"Author": "raul",
-		"Comment": "Forget the compile errors of a plugin once its file is deleted or renamed, instead of listing it as failed until a restart",
+		"Comment": "Rename `rust_beta/staging` and `rust_beta/aux*` to `staging` and `aux*`, and their builds to `staging_build` and `aux*_build`",
 		"Tag": "edge_build",
-		"Date": "2026-12-25 20:51:33 +0100"
+		"Date": "2026-12-26 01:27:07 +0100"
 	}
 }
