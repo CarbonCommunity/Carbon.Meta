@@ -1,17 +1,17 @@
 {
-	"Version": "3.3.1605",
-	"InformationalVersion": "3.3.1605-MinimalUnix-rust_beta/staging-b309d03",
+	"Version": "3.3.1606",
+	"InformationalVersion": "3.3.1606-MinimalUnix-staging-aa1aca1",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "MinimalUnix",
 	"Commit": {
-		"Branch": "rust_beta/staging",
-		"HashLong": "b309d036936372e8e9118cd444a36a7d5ad148a5",
-		"HashShort": "b309d03",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/b309d036936372e8e9118cd444a36a7d5ad148a5",
+		"Branch": "staging",
+		"HashLong": "aa1aca1e3c6061d0d0dca44f408e0ff2f7c7317c",
+		"HashShort": "aa1aca1",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/aa1aca1e3c6061d0d0dca44f408e0ff2f7c7317c",
 		"Author": "raul",
 		"Comment": "Merged from main",
-		"Tag": "rustbeta_staging_build",
-		"Date": "2026-12-25 21:52:31 +0100"
+		"Tag": "staging_build",
+		"Date": "2026-12-26 01:27:09 +0100"
 	}
 }
