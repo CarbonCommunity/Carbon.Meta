@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1378",
-	"InformationalVersion": "3.1.1378-Minimal-main-ab171b1",
+	"Version": "3.1.1379",
+	"InformationalVersion": "3.1.1379-Minimal-main-1fa35a0",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Minimal",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "ab171b1d3f22c63e8c9b48780aec2f7d673e5fb1",
-		"HashShort": "ab171b1",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/ab171b1d3f22c63e8c9b48780aec2f7d673e5fb1",
+		"HashLong": "1fa35a00b95b0d189dc19ed0240c6cb43fb5ff15",
+		"HashShort": "1fa35a0",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/1fa35a00b95b0d189dc19ed0240c6cb43fb5ff15",
 		"Author": "raul",
-		"Comment": "`Analytics` rewrite what is sent to Google Analytics: a new property, batched events, plugin failures, slow hooks and crashes, all kept anonymous",
+		"Comment": "Add `FerriteProfiler` (`c.profile.capture`) to record every call with Ferrite's method profiler, and `StressTest` (`c.stress.start`) to compare frame times under simulated load",
 		"Tag": "edge_build",
-		"Date": "2026-12-26 18:57:40 +0100"
+		"Date": "2026-12-27 02:25:16 +0100"
 	}
 }
