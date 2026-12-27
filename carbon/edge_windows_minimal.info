@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1379",
-	"InformationalVersion": "3.1.1379-Minimal-main-1fa35a0",
+	"Version": "3.1.1380",
+	"InformationalVersion": "3.1.1380-Minimal-main-a5d6eac",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Minimal",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "1fa35a00b95b0d189dc19ed0240c6cb43fb5ff15",
-		"HashShort": "1fa35a0",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/1fa35a00b95b0d189dc19ed0240c6cb43fb5ff15",
-		"Author": "raul",
-		"Comment": "Add `FerriteProfiler` (`c.profile.capture`) to record every call with Ferrite's method profiler, and `StressTest` (`c.stress.start`) to compare frame times under simulated load",
+		"HashLong": "a5d6eacc0816f2cb634fa6d2d62c2218ddfb9ed5",
+		"HashShort": "a5d6eac",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/a5d6eacc0816f2cb634fa6d2d62c2218ddfb9ed5",
+		"Author": "evs-ptr",
+		"Comment": "Merge branch 'fix/online-players-constructor'",
 		"Tag": "edge_build",
-		"Date": "2026-12-27 02:25:16 +0100"
+		"Date": "2026-12-27 16:20:28 +0100"
 	}
 }
