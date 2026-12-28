@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1386",
-	"InformationalVersion": "3.1.1386-MinimalUnix-main-678cf53",
+	"Version": "3.1.1387",
+	"InformationalVersion": "3.1.1387-MinimalUnix-main-428a2e3",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "MinimalUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "678cf534536a4cae14b3a8e8d1e331eb811ba447",
-		"HashShort": "678cf53",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/678cf534536a4cae14b3a8e8d1e331eb811ba447",
+		"HashLong": "428a2e31e9bb4a95a28fc1f8651b4c4023e3b035",
+		"HashShort": "428a2e3",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/428a2e31e9bb4a95a28fc1f8651b4c4023e3b035",
 		"Author": "raul",
-		"Comment": "Merge branch 'fix/panel-map-hitches'",
+		"Comment": "Merge branch 'fix/ferrite-nrbf-spam'",
 		"Tag": "edge_build",
-		"Date": "2026-12-28 13:23:36 +0100"
+		"Date": "2026-12-28 14:04:01 +0100"
 	}
 }
