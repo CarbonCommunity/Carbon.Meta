@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1389",
-	"InformationalVersion": "3.1.1389-Debug-main-02bf177",
+	"Version": "3.1.1390",
+	"InformationalVersion": "3.1.1390-Debug-main-c7768b8",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Debug",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "02bf177cbe85bb594f1567b3f2e1c3a2951c3dcb",
-		"HashShort": "02bf177",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/02bf177cbe85bb594f1567b3f2e1c3a2951c3dcb",
-		"Author": "evs-ptr",
-		"Comment": "Merge branch 'perf/plugin-compile'",
+		"HashLong": "c7768b80d255238f521a324c0aad5fe708cc033e",
+		"HashShort": "c7768b8",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/c7768b80d255238f521a324c0aad5fe708cc033e",
+		"Author": "raul",
+		"Comment": "Merge branch 'feature/shop-skins'",
 		"Tag": "edge_build",
-		"Date": "2026-12-28 17:52:25 +0100"
+		"Date": "2026-12-28 19:52:36 +0100"
 	}
 }
