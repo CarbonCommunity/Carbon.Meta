@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1384",
-	"InformationalVersion": "3.1.1384-Minimal-main-860ced9",
+	"Version": "3.1.1385",
+	"InformationalVersion": "3.1.1385-Minimal-main-4f3e76e",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Minimal",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "860ced9e826c3fd37cca1bac96e2620c66621b79",
-		"HashShort": "860ced9",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/860ced9e826c3fd37cca1bac96e2620c66621b79",
+		"HashLong": "4f3e76e03b3f7d61ef8dc16fbfdcf1976190293f",
+		"HashShort": "4f3e76e",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/4f3e76e03b3f7d61ef8dc16fbfdcf1976190293f",
 		"Author": "evs-ptr",
-		"Comment": "Merge pull request #161 from pedrodevs00/show-group-permissions  Add c.show group <name> perms",
+		"Comment": "Merge branch 'fix/root-logger-write'",
 		"Tag": "edge_build",
-		"Date": "2026-12-28 08:41:07 +0100"
+		"Date": "2026-12-28 09:56:10 +0100"
 	}
 }

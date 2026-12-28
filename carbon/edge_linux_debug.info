@@ -1,17 +1,1 @@
-{
-	"Version": "3.1.1384",
-	"InformationalVersion": "3.1.1384-DebugUnix-main-860ced9",
-	"Protocol": "2027.01.07.0",
-	"Platform": "Linux",
-	"Config": "DebugUnix",
-	"Commit": {
-		"Branch": "main",
-		"HashLong": "860ced9e826c3fd37cca1bac96e2620c66621b79",
-		"HashShort": "860ced9",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/860ced9e826c3fd37cca1bac96e2620c66621b79",
-		"Author": "evs-ptr",
-		"Comment": "Merge pull request #161 from pedrodevs00/show-group-permissions  Add c.show group <name> perms",
-		"Tag": "edge_build",
-		"Date": "2026-12-28 08:41:07 +0100"
-	}
-}
+Not Found
