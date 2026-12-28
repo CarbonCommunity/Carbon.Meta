@@ -1,17 +1,1 @@
-{
-	"Version": "3.1.1383",
-	"InformationalVersion": "3.1.1383-DebugUnix-main-30862e0",
-	"Protocol": "2027.01.07.0",
-	"Platform": "Linux",
-	"Config": "DebugUnix",
-	"Commit": {
-		"Branch": "main",
-		"HashLong": "30862e0dca9df4318f04c96c0dd7472477ade931",
-		"HashShort": "30862e0",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/30862e0dca9df4318f04c96c0dd7472477ade931",
-		"Author": "raul",
-		"Comment": "Merge branch 'fix/panel-security'",
-		"Tag": "edge_build",
-		"Date": "2026-12-28 03:57:54 +0100"
-	}
-}
+Not Found
