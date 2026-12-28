@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1388",
-	"InformationalVersion": "3.1.1388-MinimalUnix-main-81af119",
+	"Version": "3.1.1389",
+	"InformationalVersion": "3.1.1389-MinimalUnix-main-02bf177",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "MinimalUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "81af119db158eeadf649ba6610793564a1d4c7f9",
-		"HashShort": "81af119",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/81af119db158eeadf649ba6610793564a1d4c7f9",
-		"Author": "raul",
-		"Comment": "Merge branch 'feature/map-block-looks'",
+		"HashLong": "02bf177cbe85bb594f1567b3f2e1c3a2951c3dcb",
+		"HashShort": "02bf177",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/02bf177cbe85bb594f1567b3f2e1c3a2951c3dcb",
+		"Author": "evs-ptr",
+		"Comment": "Merge branch 'perf/plugin-compile'",
 		"Tag": "edge_build",
-		"Date": "2026-12-28 16:55:41 +0100"
+		"Date": "2026-12-28 17:52:25 +0100"
 	}
 }
