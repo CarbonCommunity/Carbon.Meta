@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1381",
-	"InformationalVersion": "3.1.1381-MinimalUnix-main-3b564d4",
+	"Version": "3.1.1382",
+	"InformationalVersion": "3.1.1382-MinimalUnix-main-c40898a",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "MinimalUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "3b564d45a565c8f074478432371aee9c53848291",
-		"HashShort": "3b564d4",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/3b564d45a565c8f074478432371aee9c53848291",
-		"Author": "evs-ptr",
-		"Comment": "Merge branch 'perf/idle-panels'",
+		"HashLong": "c40898ae3fb3663c29294a3a902b2f38056bc598",
+		"HashShort": "c40898a",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/c40898ae3fb3663c29294a3a902b2f38056bc598",
+		"Author": "raul",
+		"Comment": "Merge branch 'fix/webrcon'",
 		"Tag": "edge_build",
-		"Date": "2026-12-27 20:36:01 +0100"
+		"Date": "2026-12-28 02:36:34 +0100"
 	}
 }
