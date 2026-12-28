@@ -1,1 +1,17 @@
-Not Found
+{
+	"Version": "3.1.1385",
+	"InformationalVersion": "3.1.1385-DebugUnix-main-4f3e76e",
+	"Protocol": "2027.01.07.0",
+	"Platform": "Linux",
+	"Config": "DebugUnix",
+	"Commit": {
+		"Branch": "main",
+		"HashLong": "4f3e76e03b3f7d61ef8dc16fbfdcf1976190293f",
+		"HashShort": "4f3e76e",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/4f3e76e03b3f7d61ef8dc16fbfdcf1976190293f",
+		"Author": "evs-ptr",
+		"Comment": "Merge branch 'fix/root-logger-write'",
+		"Tag": "edge_build",
+		"Date": "2026-12-28 09:56:10 +0100"
+	}
+}
