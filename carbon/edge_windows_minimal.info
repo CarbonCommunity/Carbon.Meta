@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1387",
-	"InformationalVersion": "3.1.1387-Minimal-main-428a2e3",
+	"Version": "3.1.1388",
+	"InformationalVersion": "3.1.1388-Minimal-main-81af119",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Minimal",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "428a2e31e9bb4a95a28fc1f8651b4c4023e3b035",
-		"HashShort": "428a2e3",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/428a2e31e9bb4a95a28fc1f8651b4c4023e3b035",
+		"HashLong": "81af119db158eeadf649ba6610793564a1d4c7f9",
+		"HashShort": "81af119",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/81af119db158eeadf649ba6610793564a1d4c7f9",
 		"Author": "raul",
-		"Comment": "Merge branch 'fix/ferrite-nrbf-spam'",
+		"Comment": "Merge branch 'feature/map-block-looks'",
 		"Tag": "edge_build",
-		"Date": "2026-12-28 14:04:01 +0100"
+		"Date": "2026-12-28 16:55:41 +0100"
 	}
 }
