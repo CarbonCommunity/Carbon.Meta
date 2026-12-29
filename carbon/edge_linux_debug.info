@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1392",
-	"InformationalVersion": "3.1.1392-DebugUnix-main-d88c314",
+	"Version": "3.1.1393",
+	"InformationalVersion": "3.1.1393-DebugUnix-main-c4938c3",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "DebugUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "d88c314093bec358f195381719ff2a88674c7f84",
-		"HashShort": "d88c314",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/d88c314093bec358f195381719ff2a88674c7f84",
+		"HashLong": "c4938c3bb30f139d5268c67ca78395e7974fdfe7",
+		"HashShort": "c4938c3",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/c4938c3bb30f139d5268c67ca78395e7974fdfe7",
 		"Author": "raul",
-		"Comment": "Merge branch 'live-map-health'",
+		"Comment": "Merge branch 'live-map-animals'",
 		"Tag": "edge_build",
-		"Date": "2026-12-28 21:38:46 +0100"
+		"Date": "2026-12-29 01:55:31 +0100"
 	}
 }
