@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1395",
-	"InformationalVersion": "3.1.1395-Debug-main-fa372a7",
+	"Version": "3.1.1396",
+	"InformationalVersion": "3.1.1396-Debug-main-ae86ea7",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Debug",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "fa372a7b9dac398ad7210851930ac1590e05e397",
-		"HashShort": "fa372a7",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/fa372a7b9dac398ad7210851930ac1590e05e397",
+		"HashLong": "ae86ea7510706d5ca98a8efee8fa24bacc158670",
+		"HashShort": "ae86ea7",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/ae86ea7510706d5ca98a8efee8fa24bacc158670",
 		"Author": "raul",
-		"Comment": "Merge branch 'feature/live-entities'",
+		"Comment": "Merge branch 'fix/live-map-size'",
 		"Tag": "edge_build",
-		"Date": "2026-12-30 18:57:19 +0100"
+		"Date": "2026-12-30 19:43:41 +0100"
 	}
 }
