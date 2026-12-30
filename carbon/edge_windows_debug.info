@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1396",
-	"InformationalVersion": "3.1.1396-Debug-main-ae86ea7",
+	"Version": "3.1.1397",
+	"InformationalVersion": "3.1.1397-Debug-main-421e4d2",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Debug",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "ae86ea7510706d5ca98a8efee8fa24bacc158670",
-		"HashShort": "ae86ea7",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/ae86ea7510706d5ca98a8efee8fa24bacc158670",
+		"HashLong": "421e4d2809484abcd74232b35a10749201e1d4f8",
+		"HashShort": "421e4d2",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/421e4d2809484abcd74232b35a10749201e1d4f8",
 		"Author": "raul",
-		"Comment": "Merge branch 'fix/live-map-size'",
+		"Comment": "Merge branch 'feature/keep-up'",
 		"Tag": "edge_build",
-		"Date": "2026-12-30 19:43:41 +0100"
+		"Date": "2026-12-30 20:09:43 +0100"
 	}
 }
