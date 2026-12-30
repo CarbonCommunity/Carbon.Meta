@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1393",
-	"InformationalVersion": "3.1.1393-Minimal-main-c4938c3",
+	"Version": "3.1.1394",
+	"InformationalVersion": "3.1.1394-Minimal-main-68f6ac6",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Minimal",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "c4938c3bb30f139d5268c67ca78395e7974fdfe7",
-		"HashShort": "c4938c3",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/c4938c3bb30f139d5268c67ca78395e7974fdfe7",
+		"HashLong": "68f6ac61cb58a63b47165fd9a6e28158335f68f9",
+		"HashShort": "68f6ac6",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/68f6ac61cb58a63b47165fd9a6e28158335f68f9",
 		"Author": "raul",
-		"Comment": "Merge branch 'live-map-animals'",
+		"Comment": "Merge branch 'feature/panel-looting'",
 		"Tag": "edge_build",
-		"Date": "2026-12-29 01:55:31 +0100"
+		"Date": "2026-12-30 17:41:34 +0100"
 	}
 }
