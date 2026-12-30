@@ -1,1 +1,17 @@
-Not Found
+{
+	"Version": "3.1.1394",
+	"InformationalVersion": "3.1.1394-MinimalUnix-main-68f6ac6",
+	"Protocol": "2027.01.07.0",
+	"Platform": "Linux",
+	"Config": "MinimalUnix",
+	"Commit": {
+		"Branch": "main",
+		"HashLong": "68f6ac61cb58a63b47165fd9a6e28158335f68f9",
+		"HashShort": "68f6ac6",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/68f6ac61cb58a63b47165fd9a6e28158335f68f9",
+		"Author": "raul",
+		"Comment": "Merge branch 'feature/panel-looting'",
+		"Tag": "edge_build",
+		"Date": "2026-12-30 17:41:34 +0100"
+	}
+}
