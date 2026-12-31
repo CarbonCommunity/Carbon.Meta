@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1397",
-	"InformationalVersion": "3.1.1397-DebugUnix-main-421e4d2",
+	"Version": "3.1.1398",
+	"InformationalVersion": "3.1.1398-DebugUnix-main-18e56ff",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "DebugUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "421e4d2809484abcd74232b35a10749201e1d4f8",
-		"HashShort": "421e4d2",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/421e4d2809484abcd74232b35a10749201e1d4f8",
+		"HashLong": "18e56ff69fae1e76fd9eff6c48f9e01d4a3f604b",
+		"HashShort": "18e56ff",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/18e56ff69fae1e76fd9eff6c48f9e01d4a3f604b",
 		"Author": "raul",
-		"Comment": "Merge branch 'feature/keep-up'",
+		"Comment": "Merge branch 'feature/live-map-skins'",
 		"Tag": "edge_build",
-		"Date": "2026-12-30 20:09:43 +0100"
+		"Date": "2026-12-31 14:19:30 +0100"
 	}
 }
