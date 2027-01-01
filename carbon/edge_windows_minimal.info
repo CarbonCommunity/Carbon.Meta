@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1398",
-	"InformationalVersion": "3.1.1398-Minimal-main-18e56ff",
+	"Version": "3.1.1399",
+	"InformationalVersion": "3.1.1399-Minimal-main-cb9daed",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Minimal",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "18e56ff69fae1e76fd9eff6c48f9e01d4a3f604b",
-		"HashShort": "18e56ff",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/18e56ff69fae1e76fd9eff6c48f9e01d4a3f604b",
-		"Author": "raul",
-		"Comment": "Merge branch 'feature/live-map-skins'",
+		"HashLong": "cb9daed1d074083980a431858367a37110d203ad",
+		"HashShort": "cb9daed",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/cb9daed1d074083980a431858367a37110d203ad",
+		"Author": "evs-ptr",
+		"Comment": "Merge branch 'perf/player-ui'",
 		"Tag": "edge_build",
-		"Date": "2026-12-31 14:19:30 +0100"
+		"Date": "2027-01-01 10:15:18 +0100"
 	}
 }
