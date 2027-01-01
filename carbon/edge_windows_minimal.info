@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1399",
-	"InformationalVersion": "3.1.1399-Minimal-main-cb9daed",
+	"Version": "3.1.1400",
+	"InformationalVersion": "3.1.1400-Minimal-main-c01bcbb",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Minimal",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "cb9daed1d074083980a431858367a37110d203ad",
-		"HashShort": "cb9daed",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/cb9daed1d074083980a431858367a37110d203ad",
+		"HashLong": "c01bcbba216d375c9c4781caf9aeec1b3388b141",
+		"HashShort": "c01bcbb",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/c01bcbba216d375c9c4781caf9aeec1b3388b141",
 		"Author": "evs-ptr",
-		"Comment": "Merge branch 'perf/player-ui'",
+		"Comment": "Merge branch 'fix/wrong-hook-calls'",
 		"Tag": "edge_build",
-		"Date": "2027-01-01 10:15:18 +0100"
+		"Date": "2027-01-01 19:56:10 +0100"
 	}
 }
