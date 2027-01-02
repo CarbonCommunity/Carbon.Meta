@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1402",
-	"InformationalVersion": "3.1.1402-Minimal-main-c8c0eeb",
+	"Version": "3.1.1403",
+	"InformationalVersion": "3.1.1403-Minimal-main-9f8e5c5",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Windows",
 	"Config": "Minimal",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "c8c0eebb48dd29f1493585c0ce5906bbf2127aec",
-		"HashShort": "c8c0eeb",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/c8c0eebb48dd29f1493585c0ce5906bbf2127aec",
+		"HashLong": "9f8e5c52159c1ea1f0339eae8b2dce380ed6d3b7",
+		"HashShort": "9f8e5c5",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/9f8e5c52159c1ea1f0339eae8b2dce380ed6d3b7",
 		"Author": "raul",
-		"Comment": "`PluginSources` load plugins in alphabetical order during startup, no matter how the disk lists them, and no longer hold back the ones with `// Requires:`",
+		"Comment": "Merge branch 'feature/live-voices'",
 		"Tag": "edge_build",
-		"Date": "2027-01-02 02:54:56 +0100"
+		"Date": "2027-01-02 03:47:37 +0100"
 	}
 }
