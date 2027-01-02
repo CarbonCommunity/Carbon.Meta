@@ -1,17 +1,1 @@
-{
-	"Version": "3.1.1400",
-	"InformationalVersion": "3.1.1400-Minimal-main-c01bcbb",
-	"Protocol": "2027.01.07.0",
-	"Platform": "Windows",
-	"Config": "Minimal",
-	"Commit": {
-		"Branch": "main",
-		"HashLong": "c01bcbba216d375c9c4781caf9aeec1b3388b141",
-		"HashShort": "c01bcbb",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/c01bcbba216d375c9c4781caf9aeec1b3388b141",
-		"Author": "evs-ptr",
-		"Comment": "Merge branch 'fix/wrong-hook-calls'",
-		"Tag": "edge_build",
-		"Date": "2027-01-01 19:56:10 +0100"
-	}
-}
+Not Found
