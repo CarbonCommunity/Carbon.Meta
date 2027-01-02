@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1401",
-	"InformationalVersion": "3.1.1401-MinimalUnix-main-edf6ebd",
+	"Version": "3.1.1402",
+	"InformationalVersion": "3.1.1402-MinimalUnix-main-c8c0eeb",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "MinimalUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "edf6ebd06d5acd37e5243bd91900e81165718c03",
-		"HashShort": "edf6ebd",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/edf6ebd06d5acd37e5243bd91900e81165718c03",
+		"HashLong": "c8c0eebb48dd29f1493585c0ce5906bbf2127aec",
+		"HashShort": "c8c0eeb",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/c8c0eebb48dd29f1493585c0ce5906bbf2127aec",
 		"Author": "raul",
-		"Comment": "`PluginSources` load plugins with `// Requires:` after all the others during startup again, like Carbon 2 did",
+		"Comment": "`PluginSources` load plugins in alphabetical order during startup, no matter how the disk lists them, and no longer hold back the ones with `// Requires:`",
 		"Tag": "edge_build",
-		"Date": "2027-01-02 02:15:24 +0100"
+		"Date": "2027-01-02 02:54:56 +0100"
 	}
 }
