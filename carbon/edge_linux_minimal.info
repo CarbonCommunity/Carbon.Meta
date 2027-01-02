@@ -1,17 +1,17 @@
 {
-	"Version": "3.1.1400",
-	"InformationalVersion": "3.1.1400-MinimalUnix-main-c01bcbb",
+	"Version": "3.1.1401",
+	"InformationalVersion": "3.1.1401-MinimalUnix-main-edf6ebd",
 	"Protocol": "2027.01.07.0",
 	"Platform": "Linux",
 	"Config": "MinimalUnix",
 	"Commit": {
 		"Branch": "main",
-		"HashLong": "c01bcbba216d375c9c4781caf9aeec1b3388b141",
-		"HashShort": "c01bcbb",
-		"Url": "https://github.com/CarbonCommunity/Carbon/commit/c01bcbba216d375c9c4781caf9aeec1b3388b141",
-		"Author": "evs-ptr",
-		"Comment": "Merge branch 'fix/wrong-hook-calls'",
+		"HashLong": "edf6ebd06d5acd37e5243bd91900e81165718c03",
+		"HashShort": "edf6ebd",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/edf6ebd06d5acd37e5243bd91900e81165718c03",
+		"Author": "raul",
+		"Comment": "`PluginSources` load plugins with `// Requires:` after all the others during startup again, like Carbon 2 did",
 		"Tag": "edge_build",
-		"Date": "2027-01-01 19:56:10 +0100"
+		"Date": "2027-01-02 02:15:24 +0100"
 	}
 }

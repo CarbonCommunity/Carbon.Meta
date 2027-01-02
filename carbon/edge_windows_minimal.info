@@ -1,1 +1,17 @@
-Not Found
+{
+	"Version": "3.1.1401",
+	"InformationalVersion": "3.1.1401-Minimal-main-edf6ebd",
+	"Protocol": "2027.01.07.0",
+	"Platform": "Windows",
+	"Config": "Minimal",
+	"Commit": {
+		"Branch": "main",
+		"HashLong": "edf6ebd06d5acd37e5243bd91900e81165718c03",
+		"HashShort": "edf6ebd",
+		"Url": "https://github.com/CarbonCommunity/Carbon/commit/edf6ebd06d5acd37e5243bd91900e81165718c03",
+		"Author": "raul",
+		"Comment": "`PluginSources` load plugins with `// Requires:` after all the others during startup again, like Carbon 2 did",
+		"Tag": "edge_build",
+		"Date": "2027-01-02 02:15:24 +0100"
+	}
+}
